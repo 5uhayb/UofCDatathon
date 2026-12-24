@@ -1,6 +1,6 @@
 # Pump Failure Early Warning
 
-**Team Neurons** · Regan, Naveen, Suhayb, Kashif · DSMLC Fall 2026 Datathon (Strathcona × Canary Labs)
+**Team Neurons** · Regan, Naveen, Suhayb, [Kashif](https://github.com/kashifshafi99) · DSMLC Fall 2026 Datathon (Strathcona × Canary Labs)
 
 | | |
 |---|---|
